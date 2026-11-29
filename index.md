@@ -25,7 +25,7 @@ Cub Scouts is open to kids in kindergarten through 5th grade, and you can join a
 
 **Legend:** 📝 RSVP needed · 🆕 New or updated · ⏰ Heads-up for upcoming action
 
-*Last updated: November 14, 2026*
+*Last updated: November 29, 2026*
 
 ---
 
@@ -107,12 +107,12 @@ Pack meetings run 6:30 to 7:30 PM at Fairview Elementary.
 | Tuesday, March 16 | Pack meeting: STEM |
 | Tuesday, April 27 | Pack meeting: Conservation |
 | Tuesday, May 18 | Pack meeting: Camping & Summer Fun |
-| Friday, May 28 to Sunday, May 30 | Advancement & Rocket Launch Campout, location to be announced |
 | Sunday, July 11 to Saturday, July 17 | Camp Ross resident camp at Goshen, for scouts who are Bears and Webelos this year |
 
 Also coming, with dates still to be confirmed:
 
 - **Spring conservation project**, in April
+- **Spring campout**, date and location to be announced
 - **Summer 2027 day camp**
 
 ---
