@@ -13,6 +13,15 @@ Past pack events, kept for reference. For upcoming events, see the [main page](h
 
 ---
 
+<a id="november-pack-meeting"></a>
+### November Pack Meeting
+
+- **Date:** Tuesday, November 17, 2026, 6:30 PM - 7:30 PM
+- **Location:** Fairview Elementary cafeteria
+- **Description:** Theme was Citizenship. Scouts packed meal kits for Food for Neighbors, a local nonprofit that stocks food pantries for students at nearby middle and high schools, using food donated by pack families.
+
+---
+
 <a id="scouting-for-food"></a>
 ### Scouting for Food
 

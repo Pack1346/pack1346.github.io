@@ -12,7 +12,7 @@ Cub Scouts is open to kids in kindergarten through 5th grade, and you can join a
 
 - **Ready to sign up?** [Register online here](https://my.scouting.org/VES/OnlineReg/1.0.0/?tu=UF-MB-082paa1346)
 - **Want more information, or have a question?** [Fill out our interest form](https://tinyurl.com/4edf2vmp) and we'll get back to you.
-- **Want to just come see?** Visit our [November Pack Meeting](#november-pack-meeting) on Tuesday, November 17. Bring a friend, no commitment.
+- **Want to just come see?** Visit our [December Pack Meeting](#december-pack-meeting) on Tuesday, December 15. Bring a friend, no commitment.
 - **Follow along:** [Pack 1346 on Facebook](https://www.facebook.com/Pack1346)
 
 ---
@@ -21,25 +21,15 @@ Cub Scouts is open to kids in kindergarten through 5th grade, and you can join a
 
 **Two places to look.** The **[Pack Calendar](/calendar)** is the whole picture on one grid: pack events, den meetings, and committee meetings, with dates, times, and locations. This page covers pack events only, in more depth: the next few are listed just below, and the full write-ups (what to bring, RSVPs, directions) follow under Events.
 
-- ⏰ 📝 🆕 **[November Pack Meeting](#november-pack-meeting)** - Tuesday, November 17, 6:30 PM in the Fairview cafeteria. Food for Neighbors packing night. **We're less than halfway to our goal of 250 meal packs.** [Sign up to donate food](https://www.signupgenius.com/go/70A0D4DA8AE22A1F58-67086738-pack) and bring it to the meeting.
+- 🆕 **[December Pack Meeting](#december-pack-meeting)** - Tuesday, December 15, 6:30 PM in the Fairview cafeteria. Race Time kickoff for the Pinewood Derby.
 
 **Legend:** 📝 RSVP needed · 🆕 New or updated · ⏰ Heads-up for upcoming action
 
-*Last updated: November 29, 2026*
+*Last updated: December 6, 2026*
 
 ---
 
 ## Events
-
----
-
-<a id="november-pack-meeting"></a>
-### November Pack Meeting
-
-- **Date:** Tuesday, November 17, 6:30 PM - 7:30 PM
-- **Location:** Fairview Elementary cafeteria
-- **Description:** Theme is Citizenship. Scouts will pack 250 meal kits for Food for Neighbors, a local nonprofit that stocks food pantries for students at nearby middle and high schools. Someone from Food for Neighbors will join us to tell the scouts who these packs help. It counts toward service hours, so record it in Scoutbook.
-- **What to bring:** 📝 🆕 Individually packaged food for the kits. [Sign up here](https://www.signupgenius.com/go/70A0D4DA8AE22A1F58-67086738-pack) to choose what you'll bring, then bring it to the meeting. The biggest needs right now are fruit cups, cracker packs, trail mix or tuna and cracker packs, bars, shelf-stable milk, and juice boxes. The signup shows only how many items are still needed; other families can't see your name.
 
 ---
 
@@ -75,7 +65,7 @@ Cub Scouts is open to kids in kindergarten through 5th grade, and you can join a
 
 - **Date:** Tuesday, February 16, 6:30 PM - 7:30 PM
 - **Location:** Fairview Elementary
-- **Description:** More details closer to the date.
+- **Description:** Theme is STEM. More details closer to the date.
 
 ---
 
@@ -103,16 +93,16 @@ Pack meetings run 6:30 to 7:30 PM at Fairview Elementary.
 
 | Date | Event |
 |------|-------|
-| Saturday, March 6 | Blue & Gold Banquet and Arrow of Light crossover, Redeeming Grace Church |
-| Tuesday, March 16 | Pack meeting: STEM |
+| Saturday, March 6, 4 PM | Blue & Gold Banquet and Arrow of Light crossover, Redeeming Grace Church |
+| Tuesday, March 16 | Pack meeting: Personal Safety |
 | Tuesday, April 27 | Pack meeting: Conservation |
 | Tuesday, May 18 | Pack meeting: Camping & Summer Fun |
+| Friday, May 21 to Sunday, May 23 | Spring campout, Camp Wilson at Pohick Bay Regional Park, Lorton |
 | Sunday, July 11 to Saturday, July 17 | Camp Ross resident camp at Goshen, for scouts who are Bears and Webelos this year |
 
 Also coming, with dates still to be confirmed:
 
 - **Spring conservation project**, in April
-- **Spring campout**, date and location to be announced
 - **Summer 2027 day camp**
 
 ---
